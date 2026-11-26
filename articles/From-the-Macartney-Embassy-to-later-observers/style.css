@@ -1,4 +1,4 @@
-/* ===== 本篇自己的样式：:root + .pair + 三张横向扫描的宽度上限 ===== */
+/* ===== 本篇自己的样式：:root + 两组 .pair + 三张横向扫描的宽度上限 ===== */
 
 :root {
   --measure: 56em;             /* 正文栏 1120px（20px 字号）。这一档现在只为英文正文和下面三张横向扫描留的，
@@ -123,20 +123,47 @@
 .pair-text > :first-child { margin-top: 0; }
 .pair-text > :last-child > p:last-child { margin-bottom: 0; }
 
-/* ===== 三张横向文档扫描（§2 扉页、§3 肖像+扉页、§4 乐谱）不进 .pair，单独限宽 =====
-   article > figure 只命中这三张：书封那一张在 .pair 里面，是 article > div.pair > figure，不匹配。
+/* ===== 三张横向文档扫描（§2 Travels 扉页、§3 肖像+扉页、§4 乐谱）不进 .pair，单独限宽 =====
+   article > figure 只命中这三张：书封和 Ti-Ping 扉页在 .pair 里面，是 article > div.pair > figure，不匹配。
    38em = 760px = site.css 缺省正文栏宽，也就是它们在还没有本文件、--measure 还是 38em 时的显示宽度。
    不夹的话，--measure 提到 56em 后它们会撑满 1120px 宽、高 778px / 660px / 731px，比一屏还高
    （按各文件实际像素算：2302×1600、2426×1430、1582×1032；夹到 760 宽后是 528 / 448 / 496）。
    居中不需要再加规则：site.css 第 308 行 figure { margin: 1.8rem auto }，块级 box 的 width 是 auto、
    被这里的 max-width 夹到 760 < 正文栏 1120，剩下的 360px 由两个 auto 外边距平分 → 左右各 180px。
-   所以再写 .center { text-align } 或 margin-inline: center 之类都是空规则（按三问就别写），
+   所以再写 .center { text-align } 之类都是空规则（按三问就别写）。
    什么时候这条理由会变：给 figure 写死 width（不是 max-width）、或者把图放进 .pair 那种 grid item 里，
    auto 外边距就不再平分剩余空间了。
    用 max-width 不用 width：手机断点 38em = 18px × 38 = 684px > 335px 的正文栏，
-   max-width 让 figure 自动缩到栏宽，width 是定宽、会溢出顶出横向滚动条。 */
+   max-width 让 figure 自动缩到栏宽，width 是定宽、会溢出顶出横向滚动条。
+   （撤掉过一条 article > figure > img { margin-inline: auto }：那是给"窄于 760 的竖版 taiping
+   单独摆中间"用的，taiping 进 .pair 后没有 img 比 figure 窄的情形，那条对谁都是 0 像素，删。） */
 article > figure {
   max-width: 38em;
+}
+
+/* 最终不用 taiping 这个class，但是保留这个记录 */
+
+/* ===== Ti-Ping 扉页（502×800 竖版）和 Lindley 第一段英文引文并排（§2）=====
+   复用上面的 .pair 骨架（grid、column-gap 1.5em、justify-content: center、右轨 29em、
+   .pair-text 的首尾外边距清零），只覆写两个宽度。和 §1 那组的差别在文字是英文：
+   汉字满 1em、每行字数可以精确数；英文按词换行、字符宽随字体变，行数只能估算再实测。
+   等高链条（20px 字号，估算）：
+     图高 = 图宽 × 800/502 = 1.5936 × 图宽；8.1em = 162px → 258px
+     文字高 = 行数 × 37；引文 185 字符 / 32 词，内容宽 420px（21em）时
+     按平均字符宽 9.0–10.5px 模拟都是 7 行 = 259px → 图−文字 ≈ −1px
+   420px 是模拟里 7 行的稳定平台（400–435px 大多数字宽档都落在 7 行），
+   写 21em 不写 21.5em：21em 已在平台内，再宽就靠近 6 行那侧的悬崖。
+   两条覆写的可观察差别：
+     .taiping > figure width 8.1em：不写就吃 §1 的 15em，图高 478px，比文字高 219px；
+     .taiping blockquote max-width 21em：不写就没有上限，吃右轨 580 − 64 = 516px，
+     英文变 6 行（222px），比图矮 36px。
+   英文没有禁则问题，但断行位置随字体（苹方/Times/缩放）变，7 行平台够宽，一般不散；
+   散了用下面 Console 脚本实测再挪 0.5em。 */
+.taiping > figure {
+  width: 10em;                /* 162px → 高 258px，追 7 行 × 37 = 259px */
+}
+.taiping blockquote {
+  max-width: 20em;             /* 420px，7 行稳定平台的中段 */
 }
 
 /* 手机上 .pair 改成一列：封面在上，引文在下 */
