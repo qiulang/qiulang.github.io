@@ -1,10 +1,3 @@
-/* 长篇英文文章：正文栏放宽，每行约 110 个字母；目录和正文的间距收窄。
-   20px 字号下 56em = 1120px。窗口不够宽时正文栏会自己缩窄，见 site.css 第六节 */
-:root {
-  --measure: 56em;
-  --toc-gap: 3rem;
-}
-
 article h2 {
   margin-top: 1.5rem;
   padding-top: 1rem;

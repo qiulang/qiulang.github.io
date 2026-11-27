@@ -118,8 +118,3 @@ blockquote td:nth-child(2) {
 
    英文 9.2px/字 是从前一次在本机渲染校准的估算值（±5%），不是这一页的实测。
    依赖它之前先用 canvas measureText 重新校准。 */
-
-:root {
-  --measure: 56em;
-  --toc-gap: 3rem;
-}

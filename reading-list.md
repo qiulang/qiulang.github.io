@@ -4,35 +4,60 @@
 
 
 
+### 2027
+
+1. **New Ideas from Dead Economists: The Introduction to Modern Economic Thought**  两年了，听了几遍，后面部分没听懂
+2. **Economix: How Our Economy Works (and Doesn't Work), in Words and Pictures** 也是经济类入门  
+3. 李飞飞 **我看见的世界**  
+4. **洪堡：奔走不歇的一生**
+5. 丘成桐 **我的几何人生**  
+6. https://udlbook.github.io/udlbook/ "**understanding deep learning**"  
+7. **The Day We Found the Universe** ？  
+8. **博弈与社会**  
+9. The Cartoon Introduction to Philosophy  
+10. 虚数的故事  
+11. **中国威尔逊**  
+12. **微积分溯源**
+
+
+
 ### 2026
 
-1. **50岁打工系列**    
+1. **50岁打工系列**    一共6本
+
 2. **Tambora**   
+
 3. **成为一把柳叶刀**  
+
 4. **命悬一线我不放手**  
+
 5. **The Greatest Sentence Ever Written** 小书  
+
 6. **阿图·葛文德 Atul Gawande**  
+   
    1. 医生的修炼  
    2. 医生的精进  
    3. 暂时不想看 **最后的告别**  
+   
 7. **李娟**  
    1. 记一忘二三  
    2. 冬牧场  **先不看了**
+   
 8. **道一风同** Doctors East Doctors West
+
 9. **中国国民性演变史** 一般
+
 10. **通往奴役之路** 
-11. **自私的基因**  在读 
-12. **Krakatoa**  
-13. **New Ideas from Dead Economists: The Introduction to Modern Economic Thought**  去年听了几遍，后面部分没听懂
-14. **Economix: How Our Economy Works (and Doesn't Work), in Words and Pictures** 也是经济类入门  
-15. 李飞飞 **我看见的世界**  
-16. 丘成桐 **我的几何人生**  
-17. https://udlbook.github.io/udlbook/ "**understanding deep learning**"  
-18. **The Day We Found the Universe** ？  
-19. **博弈与社会**  
-20. The Cartoon Introduction to Philosophy  
-21. 虚数的故事  
-22. **中国威尔逊**  
+
+11. **自私的基因** 
+
+12. **Krakatoa**  始终没听懂
+
+13. **探险家的笔记本**
+
+14. **神秘的花园** 我识破他的谎言
+
+    
 
 
 ### 2025
