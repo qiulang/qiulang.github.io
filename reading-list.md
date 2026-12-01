@@ -7,17 +7,18 @@
 ### 2027
 
 1. **New Ideas from Dead Economists: The Introduction to Modern Economic Thought**  两年了，听了几遍，后面部分没听懂
-2. **Economix: How Our Economy Works (and Doesn't Work), in Words and Pictures** 也是经济类入门  
-3. 李飞飞 **我看见的世界**  
-4. **洪堡：奔走不歇的一生**
-5. 丘成桐 **我的几何人生**  
-6. https://udlbook.github.io/udlbook/ "**understanding deep learning**"  
-7. **The Day We Found the Universe** ？  
-8. **博弈与社会**  
-9. The Cartoon Introduction to Philosophy  
-10. 虚数的故事  
-11. **中国威尔逊**  
-12. **微积分溯源**
+2. **Krakatoa** 看懂
+3. **Economix: How Our Economy Works (and Doesn't Work), in Words and Pictures** 也是经济类入门  
+4. 李飞飞 **我看见的世界**  
+5. **洪堡：奔走不歇的一生**
+6. 丘成桐 **我的几何人生**  
+7. https://udlbook.github.io/udlbook/ "**understanding deep learning**"  
+8. **The Day We Found the Universe** ？  
+9. **博弈与社会**  
+10. The Cartoon Introduction to Philosophy  
+11. 虚数的故事  
+12. **中国威尔逊**  
+13. **微积分溯源**
 
 
 
