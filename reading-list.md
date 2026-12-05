@@ -11,14 +11,15 @@
 3. **Economix: How Our Economy Works (and Doesn't Work), in Words and Pictures** 也是经济类入门  
 4. 李飞飞 **我看见的世界**  
 5. **洪堡：奔走不歇的一生**
-6. 丘成桐 **我的几何人生**  
-7. https://udlbook.github.io/udlbook/ "**understanding deep learning**"  
-8. **The Day We Found the Universe** ？  
-9. **博弈与社会**  
-10. The Cartoon Introduction to Philosophy  
-11. 虚数的故事  
-12. **中国威尔逊**  
-13. **微积分溯源**
+6. **生命进化的跃升**
+7. 丘成桐 **我的几何人生**  
+8. https://udlbook.github.io/udlbook/ "**understanding deep learning**"  
+9. **The Day We Found the Universe** ？  
+10. **博弈与社会**  
+11. The Cartoon Introduction to Philosophy  
+12. 虚数的故事  
+13. **中国威尔逊**  
+14. **微积分溯源**
 
 
 
@@ -35,15 +36,15 @@
 5. **The Greatest Sentence Ever Written** 小书  
 
 6. **阿图·葛文德 Atul Gawande**  
-   
+
    1. 医生的修炼  
    2. 医生的精进  
    3. 暂时不想看 **最后的告别**  
-   
+
 7. **李娟**  
    1. 记一忘二三  
    2. 冬牧场  **先不看了**
-   
+
 8. **道一风同** Doctors East Doctors West
 
 9. **中国国民性演变史** 一般
@@ -57,6 +58,8 @@
 13. **探险家的笔记本**
 
 14. **神秘的花园** 我识破他的谎言
+
+15. 罗素 **中国问题**
 
     
 
