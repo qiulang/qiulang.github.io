@@ -62,29 +62,33 @@ classes: hide-site-nav
 
 
 <!-- 全站访问量，数据来自 GoatCounter（需在 GoatCounter 设置里打开 "Allow adding visitor counts on your website"）。
-     只放在"读书笔记"和"文章"两个目录页。数字最多有 4 小时延迟；默认不显示，双击下方空白区域才显示 -->
-<div id="site-visits-wrap">
+     只放在"读书笔记"和"文章"两个目录页。数字最多有 4 小时延迟；默认不显示，在列表最下方 #site-visits-wrap 区域双击才显示 -->
+<div id="site-visits-wrap" title="">
   <p id="site-visits" hidden><span>访问量 Visitors</span><strong>…</strong></p>
 </div>
 <script>
   (function () {
     var wrap = document.getElementById('site-visits-wrap');
     var el = document.getElementById('site-visits');
+    if (!wrap || !el) return;
     var countEl = el.querySelector('strong');
-    var loaded = false;
 
-    fetch('https://qiulang.goatcounter.com/counter/TOTAL.json')
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) {
-        // count 是带千位分隔符的字符串，如 "1,234"
-        countEl.textContent = d.count;
-        loaded = true;
-      })
-      .catch(function () {});
+    function loadCount() {
+      return fetch('https://qiulang.goatcounter.com/counter/TOTAL.json')
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) {
+          countEl.textContent = d.count;
+        })
+        .catch(function () {
+          countEl.textContent = '—';
+        });
+    }
+
+    loadCount();
 
     wrap.addEventListener('dblclick', function () {
-      if (!loaded) return;
       el.hidden = false;
+      if (countEl.textContent === '…') loadCount();
     });
   })();
 </script>

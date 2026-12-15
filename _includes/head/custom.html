@@ -68,8 +68,12 @@
   .hide-site-nav .greedy-nav .visible-links,
   .hide-site-nav .greedy-nav__toggle { display: none; }
   /* 访问量方框：只在"读书笔记"和"文章"两个目录页底部（HTML 和脚本在那两个 index.md 里）。
-     上面一行小字标签，下面是数字；访问量不到 100 时整个方框不显示。
-     写成 :not([hidden])：设了 display 会盖过 hidden 属性，不到 100 时方框就藏不住了 */
+     默认不显示；在列表最下方 #site-visits-wrap 空白区双击后再出现。
+     写成 :not([hidden])：设了 display 会盖过 hidden 属性，否则 hidden 藏不住 */
+  #site-visits-wrap {
+    min-height: 3rem;
+    margin-top: 1.5rem;
+  }
   #site-visits:not([hidden]) {
     display: flex;
     flex-direction: column;     /* 标签和数字上下排 */
