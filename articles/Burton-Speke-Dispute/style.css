@@ -7,15 +7,9 @@
    15em 一张（300px）的话 4×15em + 间距 = 1290px，超出正文栏，一行放不下；
    要保住 15em 的替代方案是两行两列 repeat(2, 15em) + justify-content: center。
    以后如果混进一张比格子还窄的小图，max-width 只夹不放、那张会不满格，
-   那时再给 .books img 补 width: 100% */
-.books {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  column-gap: 1.5em;
-  row-gap: 1.5em;                /* 手机两列时行与行之间也要有缝；桌面只有一行，不产生任何位移 */
-  margin: 1.8rem auto 2rem;      /* 原来每张 figure 的上下节奏（site.css 第六节），挪到这一组上 */
-}
-.books figure { margin: 0; }     /* site.css 给 figure 的上下边距在格子里会变成格内空隙，四张就错位了，清零 */
+   那时再给 .books img 补 width: 100%。
+   网格、间距、figure 外边距在 site.css；这里只把缺省的两列改成四列。 */
+.books { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
 @media (max-width: 600px) {
   .books { grid-template-columns: repeat(2, minmax(0, 1fr)); }   /* 手机退两列：每张约 154px，一行四张就只剩 77px，认不出封面 */

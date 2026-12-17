@@ -296,14 +296,19 @@ main > header h1 {
    正文里的标签加 article 前缀：只作用于正文。
    页面别处的同名标签（比如参考文献的 h2）不受影响，就不用再写一条规则去撤销
    ===================================================================== */
-h1, h2, h3 { line-height: 1.35; }   /* 标题比正文的 1.85 收紧，换行时不松散 */
+h1, h2, h3, h4, h5 { line-height: 1.35; }   /* 标题比正文的 1.85 收紧，换行时不松散 */
+/* 正文字号是 1.25rem（20px）。浏览器缺省 h2–h5 用 em，父级已经是 20px 时：
+   h2 1.5em 只到 30px，但更小的一级会掉到正文以下（h4 = 1em = 20px，h5 = 0.83em ≈ 17px）。
+   这里改成 rem，按根字号算，不跟着父级的 20px 再缩一轮。阶梯：28 / 24 / 22 / 20px。 */
 article h2 {
-  font-size: 1.6rem;          /* 正文放大到 20px 后，标题相应放大，保持层级 */
+  font-size: 1.75rem;         /* 28px */
   margin: 3.2rem 0 1.2rem;    /* 上面多留、下面少留：标题贴近它下面的内容 */
   padding-top: 1.6rem;
   border-top: 1px solid var(--rule);   /* 每一节上方一条细线 */
 }
-article h3 { margin: 2rem 0 .8rem; }   /* 字号用缺省的 1.17em（约 23px），比正文 20px 大一号 */
+article h3 { font-size: 1.5rem; margin: 2rem 0 .8rem; }      /* 24px */
+article h4 { font-size: 1.375rem; margin: 1.6rem 0 .6rem; }  /* 22px */
+article h5 { font-size: 1.25rem; margin: 1.35rem 0 .5rem; }  /* 20px，与正文相同，不再小于正文 */
 article hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--rule); }   /* 分节线：缺省是凹陷的双色线，改成一条细线 */
 
 a {
@@ -323,6 +328,23 @@ figure img {
   height: auto;            /* 按比例算高度，HTML 里写了 height 属性时也不会变形 */
   margin-inline: auto;     /* 小图不满一行时居中 */
   border-radius: 4px;
+}
+
+/* 多张封面并排（Burton 四本、selfish-gene 两册）。缺省两列；
+   列数或总宽不同的，在那一篇 style.css 里覆写 grid-template-columns / max-width。 */
+.books {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.5em;
+  row-gap: 1.5em;
+  margin: 1.8rem auto 2rem;   /* 和单张 figure 的上下节奏一样，挪到这一组上 */
+}
+.books figure { margin: 0; }   /* figure 的上下外边距在格子里会变成格内空隙，清零 */
+.books figcaption {
+  margin-top: .5rem;
+  font-size: .85rem;
+  color: var(--muted);
+  text-align: center;
 }
 
 
