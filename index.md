@@ -67,6 +67,8 @@ This site is a collection of my [reading notes](./读书笔记/index.md). The bo
 
 - [阿克顿勋爵真的说过自由面临的四大挑战吗？](./articles/Acton/index.html)  这个话题其实是我在2021年在 history.stackexchange 和别人的讨论，有感而发把它重新记录下来。    
 
+- 《自私的基因》这本书我在过去很多年里读过很多次。每次都是读完前面几章就读不下去了，中英文版本都是，我也想不出原因是什么，就是没读懂作者絮絮叨叨到底要说个什么故事。这次我买了50周年版，强迫自己完整读完；再对照中文版想复读一遍，[结果有两个发现](./articles/selfish-gene/index.html)：1. 中文版的翻译简直错得离谱 2. 英文版我真的体会到道金说这本书是 young man's book.
+
 
 ---
 

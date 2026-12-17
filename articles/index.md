@@ -58,7 +58,11 @@ classes: hide-site-nav
 
   This is based on an old question I posted on History Stack Exchange back in 2021. AI has basically killed Stack Exchange since then, and I feel a bit sad thinking about all the effort I put into the platform.
 
+- [读《自私的基因》的多重感受](./selfish-gene/index.html) · 中文 · 2026年12月
   
+  《自私的基因》这本书我在过去很多年里读过很多次。每次都是读完前面几章就读不下去了，中英文版本都是，我也想不出原因是什么，就是没读懂作者絮絮叨叨到底要说个什么故事。这次我买了50周年版，强迫自己完整读完；再对照中文版想复读一遍，结果有两个发现：1. 中文版的翻译简直错得离谱 2. 英文版我真的体会到道金说这本书是 young man's book.
+
+  I have picked up _The Selfish Gene_ many times over the years and always stalled after the first few chapters—in both Chinese and English—without quite knowing why; I never felt I grasped what Dawkins was driving at. This time I bought the 50th-anniversary edition and made myself read it through, then went back to the Chinese translation for a second pass. Two takeaways: the Chinese rendering is shockingly bad. I finally see why the book is called "a young man's book".
 
 
 <!-- 全站访问量，数据来自 GoatCounter（需在 GoatCounter 设置里打开 "Allow adding visitor counts on your website"）。
@@ -83,9 +87,9 @@ classes: hide-site-nav
           countEl.textContent = '—';
         });
     }
-
+    
     loadCount();
-
+    
     wrap.addEventListener('dblclick', function () {
       el.hidden = false;
       if (countEl.textContent === '…') loadCount();
