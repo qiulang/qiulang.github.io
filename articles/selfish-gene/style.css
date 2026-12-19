@@ -1,6 +1,6 @@
 /* 对比用的封面并排。网格在 site.css 的 .books；这里只限总宽，两册不要拉满正文栏。 */
 
-.books { max-width: 28em; }
+.books { max-width: 36em; }
 
 :root { --toc-gap: 2rem; }
 

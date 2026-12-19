@@ -1,8 +1,8 @@
-# A Review of *The Selfish Gene*
+# Rereading The Selfish Gene: A Few Personal Notes
 
 In the introduction to the 30th anniversary edition, Dawkins recalls that his former teacher, Arthur Cain, described the book in 1976 as a **young man's book**.
 
-Rereading the book, I can really appreciate what Cain meant.
+Rereading the book, I can really appreciate what Cain meant. Here are some of my thoughts.
 
 ## 1. Blurring the Distinction Between Established Facts, Theoretical Deductions, and Untested Hypotheses
 
@@ -26,7 +26,7 @@ Several examples particularly stand out:
 
 The problem is not that Dawkins never identifies his fictional examples as hypothetical. Rather, even when he does so at the beginning, the vivid and detailed descriptions that follow may cause readers to forget the original source of the information over time.
 
-There is a relevant concept in psychology: **source-monitoring error**. Readers may remember a particular biological behaviour but forget whether it came from actual scientific observation or from a thought experiment constructed by the author.
+There is a relevant concept in psychology: [**source-monitoring error**](https://en.wikipedia.org/wiki/Source-monitoring_error). Readers may remember a particular biological behaviour but forget whether it came from actual scientific observation or from a thought experiment constructed by the author.
 
 This would not be a problem in a novel, but in a book intended to communicate scientific knowledge, it may undermine the reliability of the knowledge readers acquire.
 
@@ -36,9 +36,11 @@ One example is the discussion of sex investment ratios in Hymenoptera in Chapter
 
 However, why a ratio of genetic relatedness should translate into an optimal investment ratio is not self-evident. The reasoning also involves Fisher's principle of sex allocation, negative frequency-dependent selection, and marginal reproductive returns.
 
-Meanwhile, in explaining concepts such as the extended phenotype and the reproductive strategies of hypothetical seaweeds, Dawkins devotes considerable space to matters that could have been explained more concisely.
+By contrast, in explaining the extended phenotype in Chapter 13, Dawkins devotes considerable space to discussing the protective cases constructed by caddisfly larvae. Yet the central concept is relatively straightforward: the phenotypic effects of a gene are not confined to the organism itself; external structures whose construction is influenced by genes can also form part of their extended phenotype.
 
-**The amount of explanation is unevenly distributed: Dawkins elaborates excessively where brevity would suffice, yet provides insufficient reasoning where a rigorous explanation is genuinely needed.**
+Similarly, to illustrate the potential evolutionary advantages of a single-cell reproductive bottleneck, Dawkins invents two hypothetical seaweeds, Bottle-wrack and Splurge-weed, and goes into considerable detail about their fictional natural history.
+
+Compared with his derivation of the optimal female-to-male investment ratio in Chapter 10, these examples highlight what I see as an imbalance in the allocation of explanatory detail: **Dawkins elaborates excessively where brevity would suffice, yet provides insufficient reasoning where a rigorous explanation is genuinely needed.**
 
 ## 3. An Excessively Polemical and Didactic Writing Style
 
@@ -48,7 +50,11 @@ At times, I get the impression that Dawkins is not merely explaining a scientifi
 
 In a scientific book, I would prefer the author to present the evidence, premises, reasoning, and conclusions clearly, allowing readers to reach their own judgements, rather than relying primarily on rhetorical persuasion.
 
-**Stylistic cleverness should serve scientific clarity, rather than compete with it.**
+All this keeps reminding me of Dawkins's own words in the preface to the first edition: 
+
+> This book should be read almost as though it were science fiction. It is designed to appeal to the imagination. But it is not science fiction: it is science.
+
+But I feel that he sometimes goes a little too far in making it read like science fiction.
 
 ## Chapter 3 — *Immortal Coils*: A Case Study
 
@@ -115,10 +121,16 @@ It is only towards the end of this extended discussion that Dawkins explicitly c
 
 Had Dawkins made this purpose clear before introducing Medawar's theory, readers would have found it much easier to understand why so much of the chapter was devoted to ageing and death, and how this discussion related to the central theme of *Immortal Coils*.
 
+### An Unexpected Connection
+
 While trying to understand why Medawar regarded the altruistic explanation of death as a circular argument, I was suddenly reminded of Steve Jobs's famous commencement address at Stanford University in 2005:
 
-> Death is very likely the single best invention of Life. It is Life's change agent. It clears out the old to make way for the new.
+> Death is very likely the single best invention of life. It is life's change agent. It clears out the old to make way for the new.
 
 When I heard this speech in my younger years, I regarded it simply as a deeply inspiring philosophical reflection on life.
 
-It was only when rereading *The Selfish Gene* that I suddenly realised that, if taken as a biological explanation of death, Jobs's statement exemplifies precisely the kind of thinking that Dawkins criticises here as *naive group selection*.
+It was only when rereading *The Selfish Gene* that I suddenly realised that, if taken as a biological explanation of death, Jobs's statement exemplifies precisely the kind of thinking that Dawkins criticises here as *naive group selection* : "Old individuals die as an act of altruism to the rest of the species".
+
+
+
+**P.S.** For a more comprehensive review, including my comments on the Chinese translation, [see here](./index.html). The page is bilingual.
