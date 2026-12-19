@@ -32,6 +32,9 @@ This site is a collection of my [reading notes](./读书笔记/index.md). The bo
 
 - In my early 20s, I accepted the standard picture of the High Qing as a golden age. It took me a long time to realize how ridiculous that was. When I later read John Barrow’s Travels in China and Macartney’s journal, I did so with deep admiration for the writers’ perceptiveness—and utter shame for our own history — [My Take on this](./articles/From-the-Macartney-Embassy-to-later-observers/index.html).
 
+- In the introduction to the 30th anniversary edition of "The Selfish Gene", Dawkins recalls that his former teacher, Arthur Cain, described the book in 1976 as a **young man's book**. Rereading the book, [I can really appreciate what Cain meant](./articles/selfish-gene/book-review.html).
+
+
 
 ---
 
