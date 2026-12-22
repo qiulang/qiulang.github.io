@@ -63,6 +63,14 @@ classes: hide-site-nav
   《自私的基因》这本书我在过去很多年里读过很多次。每次都是读完前面几章就读不下去了，中英文版本都是，我也想不出原因是什么，就是没读懂作者絮絮叨叨到底要说个什么故事。这次我买了50周年版，强迫自己完整读完；再对照中文版想复读一遍，结果有两个发现：1. 中文版的翻译简直错得离谱 2. 英文版我真的体会到道金说这本书是 young man's book.
 
   I have picked up _The Selfish Gene_ many times over the years and always stalled after the first few chapters—in both Chinese and English—without quite knowing why; I never felt I grasped what Dawkins was driving at. This time I bought the 50th-anniversary edition and made myself read it through, then went back to the Chinese translation for a second pass. Two takeaways: the Chinese rendering is shockingly bad. I finally see why the book is called "a young man's book".
+  
+- [重读”我的信仰“](./what-I-believe/index.html) · 中文 · 2026年12月
+
+   胡适于1931年1、2月在美国《论坛》(Forum) 发表了英文 “What I Believe”，中译“我的信仰”。⽂章很多内容都与他后来的自传《四⼗⾃述》⼀脉相承，⽆异于《四⼗⾃述》的“前传”。“我的信仰” 至今只有30年代的两个中文译本，一个是向真（其人经历不可考，可能是笔名）翻译的版本，一个是流传更广的明耀五（1930 年代上海出版界一位活跃的职业译者）的版本。这两个版本有个明显的差别可以一眼辨认：向真的版本没有认出 **天生我材必有用** ，翻译成 “有人用武力，任出吾身物。” 还加了备注（Some use might yet be made of this material born in me。这一句一时也查不出原文。） 但是除了之外，两个版本都犯了很多相同的、现在看来有些不可思议的错。
+
+  但更不可思议的是，就我目前查到的版本和资料而言，已经过去快100年了，**居然还没人对他们的翻译版本做认真的校对，并提出修改意见！**
+
+  In January and February 1931 Hu Shi published _What I Believe_ in the American magazine _Forum_; the piece reads like a prequel to his later _Autobiography at Forty_. Nearly a century on, there are still only two Chinese translations from the 1930s—by Xiang Zhen and the better-known Ming Yaowu—and you can spot Xiang Zhen’s edition at a glance: he never recognized **天生我材必有用**, rendering it as “有人用武力，任出吾身物,” with a footnote admitting he could not identify the Chinese source. Beyond that, the two versions share many of the same astonishing mistakes. What surprises me more is that, as far as I can tell, nobody has ever seriously proofread either translation and published corrections.
 
 
 <!-- 全站访问量，数据来自 GoatCounter（需在 GoatCounter 设置里打开 "Allow adding visitor counts on your website"）。
