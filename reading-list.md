@@ -6,20 +6,21 @@
 
 ### 2027
 
-1. **New Ideas from Dead Economists: The Introduction to Modern Economic Thought**  两年了，听了几遍，后面部分没听懂
-2. **Krakatoa** 看懂
-3. **Economix: How Our Economy Works (and Doesn't Work), in Words and Pictures** 也是经济类入门  
-4. 李飞飞 **我看见的世界**  
-5. **洪堡：奔走不歇的一生**
-6. **生命进化的跃升**
-7. 丘成桐 **我的几何人生**  
-8. https://udlbook.github.io/udlbook/ "**understanding deep learning**"  
-9. **The Day We Found the Universe** ？  
-10. **博弈与社会**  
-11. The Cartoon Introduction to Philosophy  
-12. 虚数的故事  
-13. **中国威尔逊**  
-14. **微积分溯源**
+1. 罗素 **中国问题**
+2. **New Ideas from Dead Economists: The Introduction to Modern Economic Thought**  两年了，听了几遍，后面部分没听懂
+3. **Krakatoa** 看懂
+4. **Economix: How Our Economy Works (and Doesn't Work), in Words and Pictures** 也是经济类入门  
+5. 李飞飞 **我看见的世界**  
+6. **洪堡：奔走不歇的一生**
+7. **生命进化的跃升**
+8. 丘成桐 **我的几何人生**  
+9. https://udlbook.github.io/udlbook/ "**understanding deep learning**"  
+10. **The Day We Found the Universe** ？  
+11. **博弈与社会**  
+12. The Cartoon Introduction to Philosophy  
+13. 虚数的故事  
+14. **中国威尔逊**  
+15. **微积分溯源**
 
 
 
@@ -59,7 +60,7 @@
 
 14. **神秘的花园** 我识破他的谎言
 
-15. 罗素 **中国问题**
+15. **Fridtjof Nansen: Explorer, scientist, humanitarian** by Per Vogt
 
     
 

@@ -3,7 +3,9 @@
 .books { max-width: 36em; }
 
 /* 两页扫描同宽高比；格子里拉满列宽 */
+.books a { display: block; text-decoration: none; color: inherit; }
 .books img { width: 100%; }
+.books figcaption a:hover { text-decoration: underline; }
 
 :root { --toc-gap: 2rem; }
 
