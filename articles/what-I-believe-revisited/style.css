@@ -1,0 +1,249 @@
+/* 生活哲學之修訂 独有样式。本页不引用 ../site.css。 */
+
+:root {
+  --bg: #f6f3ec;
+  --paper: #fffef9;
+  --ink: #1a1a1a;
+  --muted: #5c564c;
+  --accent: #8b4513;
+  --rule: #d4cfc4;
+  /* 试看：字号 20px 时 40em = 800px */
+  --measure: 40em;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Songti SC", "STSong", "Noto Serif TC", serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 1.25rem;        /* 20px，与 site.css 相同 */
+  line-height: 1.75;
+}
+a { color: var(--accent); }
+header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+  padding: 1.5rem 1.25rem 1rem;
+}
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.3rem; }
+header h1 {
+  margin: 0 0 0.35rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.subtitle { margin: 0; color: var(--muted); font-size: 0.95rem; }
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255,254,249,0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--rule);
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  /* 读到哪一节，对应链接匹配 :target-current。与 site.css 目录相同，不需要 JS。
+     Chrome / Edge 支持；Safari / Firefox 暂不支持时只是不加亮。 */
+  scroll-target-group: auto;
+}
+nav a {
+  text-decoration: none;
+  padding: 0.25rem 0.55rem;
+}
+nav a:is(:hover, :target-current),
+.nav-notes:has(.nav-sub a:target-current) > a {
+  background: #f3e6d4;
+  font-weight: 600;
+}
+.nav-notes { position: relative; }
+.nav-notes > a { display: inline-block; }
+.nav-sub {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  min-width: 14em;
+  padding: 0.35rem 0;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.08);
+}
+.nav-notes:hover .nav-sub,
+.nav-notes:focus-within .nav-sub {
+  display: block;
+}
+.nav-sub a {
+  display: block;
+  white-space: nowrap;
+}
+.notes-content h2 { scroll-margin-top: 3.5rem; }
+main { max-width: var(--measure); margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+section { margin-bottom: 2.5rem; }
+section > h2 {
+  margin: 0 0 1rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--accent);
+}
+.meta dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1rem;
+  font-size: 0.9rem;
+  margin: 0 0 1rem;
+}
+.meta dt { color: var(--muted); margin: 0; }
+.meta dd { margin: 0; }
+.note {
+  background: #faf6ee;
+  border-left: 3px solid var(--accent);
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 1rem 0;
+}
+/* 书影并排。规则来自 site.css 的 .books；本页不引用 site.css，所以写在这里。
+   大图要缩进格子，补上 site.css 里 figure img 的 max-width。 */
+.books {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  column-gap: 1.5em;
+  row-gap: 1.5em;
+  margin: 1.8rem auto 2rem;
+}
+.books figure { margin: 0; }
+.books figcaption {
+  margin-top: .5rem;
+  font-size: .85rem;
+  color: var(--muted);
+  text-align: center;
+}
+.books img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+.article h2 { margin: 3.2rem 0 1.2rem; }
+.article h3 { margin: 2rem 0 .8rem; }
+#appendix-1 h3,
+#appendix-2 h3 { text-align: center; }
+.bio {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  background: #faf8f4;
+  border: 1px solid var(--rule);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.bio p { margin: 0; text-indent: 0; }
+.zh p, .en p {
+  margin: 0 0 1em;
+  text-align: justify;
+  text-indent: 2em;
+}
+.en,
+.en-title {
+  font-family: Georgia, "Times New Roman", "Noto Serif", serif;
+}
+.en-title {
+  font-style: italic;
+}
+.notes-content > h1 {
+  display: none;
+}
+.notes-content h2 {
+  color: var(--accent);
+}
+.notes-content p, .notes-content li {
+  text-indent: 0;
+}
+.notes-content blockquote {
+  margin: 0.5rem 0 0.75rem;
+  padding: 0.5rem 0 0.5rem 1rem;
+  border-left: 3px solid var(--rule);
+  color: var(--muted);
+}
+.notes-content blockquote p {
+  margin: 0.35rem 0;
+}
+.notes-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  line-height: 1.45;
+}
+.notes-content th, .notes-content td {
+  border: 1px solid var(--rule);
+  padding: 0.45rem 0.5rem;
+  vertical-align: top;
+}
+.notes-content th {
+  background: #faf8f4;
+  font-weight: 600;
+}
+.notes-content table:has(th:nth-child(5)) {
+  table-layout: fixed;
+}
+.notes-content table:has(th:nth-child(5)) :is(th, td):first-child {
+  width: 7.5em;
+  white-space: nowrap;
+}
+.notes-content table:has(th:nth-child(5)) :is(th, td):is(:nth-child(2), :nth-child(4)) {
+  width: 18%;
+}
+.notes-content table:has(th:nth-child(5)) :is(th, td):nth-child(3) {
+  width: 8em;
+}
+.notes-content table:has(th:nth-child(5)) th:nth-child(3) {
+  white-space: nowrap;
+}
+.notes-content ol, .notes-content ul {
+  padding-left: 1.35rem;
+  margin: 0.5rem 0 1rem;
+}
+.notes-content .footnote {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+}
+.notes-content .footnote hr {
+  margin: 0 0 1rem;
+  border: 0;
+  border-top: 1px solid var(--rule);
+}
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding: 2rem 1rem;
+  border-top: 1px solid var(--rule);
+}
+/* 回到顶部。规则来自 site.css 第八节；本页不引用 site.css，所以写在这里。 */
+.to-top {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  padding: .4rem .6rem;
+  background: var(--bg);
+}
+
+@media (max-width: 600px) {
+  body { font-size: 1.125rem; }   /* 18px，与 site.css 相同 */
+  .notes-content table:has(th:nth-child(5)) {
+    table-layout: auto;
+  }
+  .notes-content table:has(th:nth-child(5)) :is(th, td):nth-child(-n+4) {
+    width: auto;
+  }
+  .notes-content table:has(th:nth-child(5)) :is(th, td):first-child,
+  .notes-content table:has(th:nth-child(5)) th:nth-child(3) {
+    white-space: normal;
+  }
+}
