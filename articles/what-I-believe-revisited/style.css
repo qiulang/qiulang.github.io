@@ -20,6 +20,10 @@ body {
   line-height: 1.75;
 }
 a { color: var(--accent); }
+/* 宋体/衬线中文的粗体多为合成加粗，视觉差别小；用主题色＋足字重让 strong 明显。
+   若想要荧光笔效果，改用下面这行（二选一）：
+   strong, b { font-weight: 700; background: #f3e2c2; padding: 0 .15em; border-radius: 2px; } */
+strong, b { font-weight: 700; color: var(--accent); }
 header {
   background: var(--paper);
   border-bottom: 1px solid var(--rule);

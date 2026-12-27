@@ -71,6 +71,10 @@ classes: hide-site-nav
   但更不可思议的是，就我目前查到的版本和资料而言，已经过去快100年了，**居然还没人对他们的翻译版本做认真的校对，并提出修改意见！**
 
   In January and February 1931 Hu Shi published _What I Believe_ in the American magazine _Forum_; the piece reads like a prequel to his later _Autobiography at Forty_. Nearly a century on, there are still only two Chinese translations from the 1930s—by Xiang Zhen and the better-known Ming Yaowu—and you can spot Xiang Zhen’s edition at a glance: he never recognized **天生我材必有用**, rendering it as “有人用武力，任出吾身物,” with a footnote admitting he could not identify the Chinese source. Beyond that, the two versions share many of the same astonishing mistakes. What surprises me more is that, as far as I can tell, nobody has ever seriously proofread either translation and published corrections.
+  
+- [重读”我的信仰“之二](./what-I-believe-revisited/index.html) · 中文 · 2026年12月  
+  
+  1939年胡适对自己在1931文章做了一篇简单的更新，1941年上海长风书店编印的“青年丛书”中辑有《我的信仰》一书，该书收录了胡适的这篇文章。这个翻译版本和之前翻译版本存在同样问题，有明显的错误，[而且似乎也没有人对它校对过](./what-I-believe-revisited/index.html))。
 
 
 <!-- 全站访问量，数据来自 GoatCounter（需在 GoatCounter 设置里打开 "Allow adding visitor counts on your website"）。
