@@ -125,3 +125,19 @@ strong, b { font-weight: 700; color: var(--accent); }
 ```css
 strong, b { font-weight: 700; background: #f3e2c2; padding: 0 .15em; border-radius: 2px; }
 ```
+
+## 14. 勘误侧栏目录（滚动到勘误区才显示）
+
+「翻译勘误与注释」加一个固定侧栏目录 `#notes-toc`，含 h2（一～四）与 h3（各小节）两级链接。h3 新增锚点 `n1-1…n1-4`、`n2-1…n2-2`、`n4-1…n4-2`。
+
+显隐不用滚动监听，用 `IntersectionObserver` 观察 `#notes`：进入视口加 `.on`（浮现），离开（滚过或还没到）移除（隐藏）。`rootMargin: '-60px 0px 0px 0px'` 让出固定导航高度。
+
+```css
+.notes-toc { position: fixed; top: 4.5rem; right: 1rem; width: 15em; opacity: 0; visibility: hidden; transition: opacity .25s; }
+.notes-toc.on { opacity: 1; visibility: visible; }
+@media (max-width: 1359px) { .notes-toc { display: none; } }
+```
+
+- 仅宽屏（≥1360px）显示，避免遮住 800px 正文栏；窄屏仍用顶部导航的下拉菜单。
+- 侧栏自身也设 `scroll-target-group: auto`，读到哪节对应链接加亮（`:target-current`）。
+- `.notes-content h3 { scroll-margin-top: 3.5rem; }`，点目录跳转后标题停在固定导航下方。

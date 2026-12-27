@@ -251,3 +251,36 @@ footer {
     white-space: normal;
   }
 }
+
+/* 勘误侧栏目录：仅当滚动到「翻译勘误与注释」时浮现（IntersectionObserver 加 .on）。
+   宽屏才显示，避免遮住正文；窄屏仍用顶部导航的下拉菜单。 */
+.notes-toc {
+  position: fixed;
+  top: 4.5rem;
+  right: 1rem;
+  width: 15em;
+  max-height: calc(100vh - 6rem);
+  overflow: auto;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  box-shadow: 0 .4rem 1rem rgba(0, 0, 0, 0.08);
+  padding: .75rem 1rem;
+  font-size: .85rem;
+  line-height: 1.5;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .25s;
+  z-index: 15;
+  scroll-target-group: auto;
+}
+.notes-toc.on { opacity: 1; visibility: visible; }
+.notes-toc ol { list-style: none; margin: 0; padding-left: 0; }
+.notes-toc ol ol { padding-left: 1em; }
+.notes-toc a { display: block; padding: .15rem 0; text-decoration: none; }
+.notes-toc a:hover { text-decoration: underline; }
+.notes-toc a:target-current { background: #f3e6d4; font-weight: 600; }
+.notes-toc .toc-h2 { font-weight: 600; margin-top: .4rem; }
+.notes-content h3 { scroll-margin-top: 3.5rem; }
+@media (max-width: 1359px) {
+  .notes-toc { display: none; }
+}
