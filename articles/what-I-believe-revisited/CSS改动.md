@@ -1,4 +1,4 @@
-# 《生活哲學之修訂》CSS 改动记录
+# 《重審我的人生信條》CSS 改动记录
 
 本页样式在 `style.css`。本页不引用 `../site.css`，从其他文章借来的规则写在本文件里，并注明来源。
 
@@ -111,3 +111,17 @@ nav a:is(:hover, :target-current),
 ## 12. 「应远涛的翻译」表头改回一行
 
 五列表第 3 列不再和第 2、4 列同宽，改为 `8em`，表头 `white-space: nowrap`。第 2、4 列仍各 `18%`。窄屏仍允许这一列表头换行。
+
+## 13. 强调（strong）加主题色
+
+宋体／衬线中文的粗体多为浏览器合成加粗，`<strong>` 默认只加粗、笔画差别小，不明显。现给强调加主题色与足字重，与正文黑字一眼可分：
+
+```css
+strong, b { font-weight: 700; color: var(--accent); }
+```
+
+备选荧光底纹版（注释保留在 `style.css`，与上式二选一）：
+
+```css
+strong, b { font-weight: 700; background: #f3e2c2; padding: 0 .15em; border-radius: 2px; }
+```
