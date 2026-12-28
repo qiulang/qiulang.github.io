@@ -141,3 +141,13 @@ strong, b { font-weight: 700; background: #f3e2c2; padding: 0 .15em; border-radi
 - 仅宽屏（≥1360px）显示，避免遮住 800px 正文栏；窄屏仍用顶部导航的下拉菜单。
 - 侧栏自身也设 `scroll-target-group: auto`，读到哪节对应链接加亮（`:target-current`）。
 - `.notes-content h3 { scroll-margin-top: 3.5rem; }`，点目录跳转后标题停在固定导航下方。
+
+## 15. 排查：侧栏目录在 Chrome 不显示（页面缩放所致）
+
+现象：本地与 Edge 正常，Chrome 强制刷新仍不显示侧栏目录。线上 HTML 与 style.css 均含 `#notes-toc` 与 IntersectionObserver，排除"没传上去"。
+
+原因：媒体查询看的是 **CSS 像素视口**＝物理窗宽÷页面缩放。Chrome 该站缩放设为 110%，如 1440px 窗口÷1.1≈1309 CSS px，低于第 14 条的 1360px 阈值，触发 `display:none`；Edge 为 100% 故正常。强制刷新不重置缩放，所以刷新无效。
+
+排查法：console 看 `innerWidth` 是否 <1360；或 `Cmd+0` 重置缩放；或检查 devtools 是否 dock 挤窄视口。重置 100% 后目录恢复。
+
+遗留（待定）：读者放大页面时目录会悄悄消失。备选改法：断点降到 ~1200px 并收窄侧栏；或加手动开合按钮，使任何窗宽/缩放可用。尚未实施。

@@ -1,14 +1,10 @@
-/* 对比用的封面并排。网格在 site.css 的 .books；这里只限总宽，两册不要拉满正文栏。 */
-
-.books { max-width: 36em; }
-
-/* 两页扫描同宽高比；格子里拉满列宽 */
-.books a { display: block; text-decoration: none; color: inherit; }
-.books img { width: 100%; }
-.books figcaption a:hover { text-decoration: underline; }
+/* 复用 site.css 的 .books 网格，不重写列宽/gap/节奏。
+   只加必要一条：固定图高、宽度 auto → 并排两图显示等高、宽度各自适应
+   （width:auto 使图宽不受列宽约束，故无需改 grid-template-columns）。 */
+.books img { width: auto; height: 600px; }
 
 :root { --toc-gap: 2rem; }
 
 @media (max-width: 600px) {
-  .books { max-width: none; }   /* 窄屏两列已经够窄，不再额外限宽 */
+  .books img { height: 320px; }
 }
