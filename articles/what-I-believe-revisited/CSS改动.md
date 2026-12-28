@@ -151,3 +151,10 @@ strong, b { font-weight: 700; background: #f3e2c2; padding: 0 .15em; border-radi
 排查法：console 看 `innerWidth` 是否 <1360；或 `Cmd+0` 重置缩放；或检查 devtools 是否 dock 挤窄视口。重置 100% 后目录恢复。
 
 遗留（待定）：读者放大页面时目录会悄悄消失。备选改法：断点降到 ~1200px 并收窄侧栏；或加手动开合按钮，使任何窗宽/缩放可用。尚未实施。
+
+## 16. 页头右上角加朗之文 logo，回站点主页
+
+- HTML：`<header>` 内首位加 `<a class="home-logo" href="../../index.html" title="回主页"><img src="../logo-wide-song.svg" alt="朗之文" width="84" height="32" /></a>`。
+- CSS：`header { position: relative; }`；`.home-logo { position: absolute; top: 1rem; right: 1.25rem; }`；`.home-logo img { display: block; }`。
+- 窄屏（≤600px）`.home-logo` 改 `position: static; display: inline-block; margin-bottom: .5rem;`，堆到标题上方，避免与 h1 重叠。
+- 只加定位必要规则，其余页头样式不动。

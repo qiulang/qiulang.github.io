@@ -25,9 +25,16 @@ a { color: var(--accent); }
    strong, b { font-weight: 700; background: #f3e2c2; padding: 0 .15em; border-radius: 2px; } */
 strong, b { font-weight: 700; color: var(--accent); }
 header {
+  position: relative;
   background: var(--paper);
   border-bottom: 1px solid var(--rule);
   padding: 1.5rem 1.25rem 1rem;
+}
+/* 右上角朗之文 logo，回站点主页 */
+.home-logo { position: absolute; top: 1rem; right: 1.25rem; }
+.home-logo img { display: block; }
+@media (max-width: 600px) {
+  .home-logo { position: static; display: inline-block; margin-bottom: .5rem; }
 }
 h1 { font-size: 1.75rem; }
 h2 { font-size: 1.5rem; }
